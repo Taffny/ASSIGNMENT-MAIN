@@ -1,0 +1,41 @@
+form{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+   justify-content: center;
+   
+   
+}
+
+h1{
+    font-family: Arial;
+    color: rgb(38, 89, 72);
+    font-weight: 900;
+    
+    
+}
+
+
+p{
+    font-family: Arial;
+    color: rgb(32, 103, 8);
+    font-weight: 1000;
+    
+}
+
+button{
+    color:blanchedalmond;
+    background-color: rgb(55, 57, 56);
+}
+
+
+
+
+.fname{
+    color:whitesmoke;
+    font-weight: 500;
+}
+.LName{
+    color:rgb(202, 202, 202);
+    font-weight: 500;
+}
